@@ -1,0 +1,274 @@
+
+header, footer {
+    background-color: #8C4B26;
+}
+
+body {
+    background-color: #F8E2C8;
+  font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+    background-color: #B44A3F;
+  font-family: "WindSong", cursive;
+  font-weight: 600;
+  font-style: normal;
+  text-align: center;
+  font-size: 50px;
+  padding: 15px;
+
+}
+
+.intro {
+    background-color: #D27C2C;
+    padding: 15px;
+    /* margin-right: 750px; */
+    margin-left: 30px;
+    margin-right: 80px;
+    text-align: center;
+}
+
+.intro:hover {
+    background-color: #be6009;
+}
+
+.apply {
+    background-color: #D27C2C;
+    padding: 15px;
+    text-align: center;
+}
+
+.apply:hover {
+    background-color: #be6009;
+}
+
+.what2 {
+    background-color: #D27C2C;
+    padding: 15px;
+    /* margin-right: 750px; */
+    /* margin-left: 30px;
+    margin-right: 80px; */
+    text-align: center;
+}
+
+.what2:hover {
+    background-color: #be6009;
+}
+
+.what {
+    background-color: #D27C2C;
+    padding: 15px;
+    /* margin-right: 750px; */
+    /* margin-left: 30px;
+    margin-right: 80px; */
+    text-align: center;
+}
+
+.what:hover {
+    background-color: #be6009;
+}
+
+.event {
+    display: flex;
+    background-color: #D27C2C;
+    padding: 15px;
+    /* margin: 30px; */
+}
+
+.event:hover {
+    background-color: #be6009;
+}
+
+.event2 {
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.allevent {
+    display: flex;
+    margin-top: 30px;
+}
+
+/* .place {
+    display: flex;
+} */
+
+footer {
+    font-size: 10px;
+    /* line-height: 1;
+    margin:0; */
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-top: 30px;
+    /* gap: 50px; */
+}
+
+.credit {
+    display: flex;
+    flex-direction: column;
+    /* margin: 0px; */
+}
+
+#logo {
+    border-style: solid;
+    border-color: #f2cda3;
+    border-width: 1px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    cursor: url("picture/icons8-autumn-20.png"), auto;
+}
+
+.nav:hover {
+    background-color: #F8E2C8;
+    color:#8C4B26;
+
+}
+
+.nav {
+    color: #F8E2C8;
+    padding: 15px;
+  font-family: "Satisfy", cursive;
+  font-weight: 400;
+  font-style: normal;
+  transition: all .5s;
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+}
+
+.bar {
+    /* color: #F8E2C8; */
+    margin: 0px;
+    padding: 20px;
+}
+
+.contain {
+    display: flex;
+}
+
+.contain2 {
+    display: flex;
+    /* align-items: center; */
+    /* justify-content: center; */
+    align-items: stretch;
+    justify-content: space-evenly;
+
+}
+
+
+/* .demo {
+    margin-left: 400px;
+} */
+
+iframe:hover {
+    cursor: url("picture/icons8-autumn-20.png"), auto;
+}
+
+li:hover{
+    background-color: #f2cda3;
+}
+
+.light:hover {
+    background-color: #f2cda3;
+}
+
+input {
+    margin-right: 15px;
+}
+
+input:hover{
+    background-color: #f2cda3;
+}
+
+.submit {
+    background: #94433a;
+    background: linear-gradient(90deg, rgba(148, 67, 58, 1) 0%, rgba(90, 62, 43, 1) 35%, rgba(140, 75, 38, 1) 100%);
+    color:#F8E2C8;
+    font-size: 20px;
+    background-size: 200% 200%;
+    transition: background-position .5s ease-in-out;
+}
+
+.submit:hover{
+    background: linear-gradient(90deg,rgba(255, 199, 110, 1) 0%, rgba(217, 109, 37, 1) 35%, rgba(135, 50, 0, 1) 100%);
+    background-size: 200% 200%;
+    background-position: 100% 0;
+    /* font-size: 40px; */
+    /* transition: background-image ease-in-out 1s; */
+}
+
+input[type="radio"] {
+  accent-color: #D27C2C; 
+}
+
+input[type="checkbox"] {
+  accent-color: #D27C2C; 
+}
+
+img {
+    transition: all 0.5s ease;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+  .yapPIC {
+    background-image: url('picture/hisyap.jpeg');
+    background-size: cover;
+    padding: 60px;
+    transition: all .5s;
+  }
+
+.yapPIC:hover {
+    transform: scale(1.1);
+    box-shadow: 10px 10px 5px black;
+}
+
+  .yap {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    max-width: 500px;
+  }
+
+  table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    /* margin: 50px; */
+    padding: 20px;
+    transition: all .5s;
+}
+
+table:hover {
+    transform: scale(1.1);
+    box-shadow: 10px 10px 5px black;
+
+}
+
+th {
+    background-color: #B44A3F;
+}
+
+td {
+    background-color: #b86b62;
+}
+
+.orange {
+    background-color: #D27C2C;
+}
+
+.center2 {
+    text-align: center;
+    margin: 40px; 
+}
